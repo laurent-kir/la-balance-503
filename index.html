@@ -57,7 +57,7 @@
     a { color: #9bb9e1; text-decoration: none; }
     a:hover { color: #a9dbe9; }
     p > br:first-child { display: none; }
-    @media (max-width: 35.25em) { p > br:first-child { display: inline; } }
+    @media (max-width: 36.25em) { p > br:first-child { display: inline; } }
     @media (max-width: 31.25em) { body { font-size: 1.7em; } }
     @media (max-width: 29.25em) { h1 { font-size: 1.6em; } h2 { font-size: 1.3em; } }
     @media (max-width: 23.25em) { body { font-size: 1.6em; } }
@@ -70,7 +70,7 @@
     <h1>Поэтический журнал «Вѣсы»</h1>
     <h2>Вне зоны доступа :((</h2>
     <p>
-      На стороне хостинг-провайдера случился<br> технический колапс.<br>
+      На стороне хостинг-провайдера случился<br> технический коллапс.<br>
       Сайт <del>навсегда</del> временно недоступен.
     </p>
     <output></output>
@@ -83,7 +83,7 @@
   <script>(function(elem) {'use strict';
     let locked = 0;
     let timerId = 0;
-    const delay = 60e3;
+    const delay = 3e5;
     const output = elem.previousElementSibling;
 
     elem.onclick = async function() {
@@ -122,7 +122,7 @@
     setTimeout(async function loop() {
       if (await checkAccess() === 1) redirect();
       else setTimeout(loop, delay);
-    }, delay);
+    }, delay / 5);
   })(document.getElementById('check-access'));</script>
 </body>
 </html>
